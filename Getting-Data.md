@@ -2,12 +2,21 @@ If you're like most people, you just want to get a hold of the data for your own
 
 For more exhaustive documentation on using the pokedex program, see [[CLI]].
 
+# 0. Install the prerequisites
+
+On install Git, Python, and the Distribute and Virtualenv libraries for Python. **MAKE SURE YOU USE PYTHON 2**, NOT 3.
+
+On Debian or Ubuntu, that would be `sudo apt-get install git python python-distribute python-virtualenv`.
+
+On Windows, get [Git](http://git-scm.com/) and [Python](http://python.org/download/). Then get the [distribute_setup.py](http://python-distribute.org/distribute_setup.py) and run it using Python, by typing
+`C:\python\python27\bin\python C:\wherever\distribute_setup.py` in the command line (substitute whatever paths you have). (We don't have instructions for Virtualenv yet, so just skip that, or figure it out and update this page.)
+
 # 1. Get the code.
 You have two options here.
 
 You can use Git, like I do, if you're familiar with source control:
 
-    git clone git://git.veekun.com/pokedex.git
+    git clone https://encukou@github.com/veekun/pokedex.git
 
 Or you can just go to the [Downloads tab](https://github.com/eevee/pokedex/downloads) on Github and use one of the Download buttons to get a recent copy.
 
@@ -17,6 +26,8 @@ You have to do this for two reasons: (a) to make sure you have all the right lib
 Generally you can do this with:
 
     python setup.py develop
+
+(Windows users will want to use the full path, e.g. `C:\python\python27\bin\python` instead of just `python`.)
 
 You might have to invoke `sudo` if you're on a good platform, because this will install necessary libraries to your system Python directory.
 
@@ -34,10 +45,20 @@ A lot of people come ask for help, only to realize they sort of forgot this bit.
 * Be sure you've actually created the database!
 * Be sure you have Python support for it installed! Out of the box, Python ONLY supports SQLite! For PostgreSQL, you'll need `psycopg2`; for MySQL, you'll need `mysqldb`.
 
+If you don't care, you can use the default SQLite, but this won't work if you used `sudo` before.
+
 # 4. Load the data.
+
+For the default SQLite, just do:
+
+    pokedex load
+
+(Windows users will use `C:\Python27\Scripts\pokedex.exe` or similar instead of `python`).
+
+For different databases, do this:
 
     pokedex load -e postgresql://username:password@localhost/database
 
 Or, you know, something like that. This will churn away for a while (a pretty lonw while, actually). When it's done, you should have a database full of data. Congrats!
 
-For more stuff you can do with the pokedex program, and better instructions on how to use `load`, see the [[pokedex documentation]].
+For more stuff you can do with the pokedex program, and better instructions on how to use `load`, see the [[pokedex documentation]] (`pokedex -h`).
