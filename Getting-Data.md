@@ -16,9 +16,9 @@ You have two options here.
 
 You can use Git, like I do, if you're familiar with source control:
 
-    git clone https://encukou@github.com/veekun/pokedex.git
+    git clone git://github.com/veekun/pokedex.git
 
-Or you can just go to the [Downloads tab](https://github.com/eevee/pokedex/downloads) on Github and use one of the Download buttons to get a recent copy.
+Or you can just go to the [Downloads tab](https://github.com/veekun/pokedex/downloads) on Github and use one of the Download buttons to get a recent copy.
 
 # 2. "Install" the code.
 You have to do this for two reasons: (a) to make sure you have all the right libraries installed, and (b) to create the `pokedex` program, which actually loads the data into a database for you.
