@@ -61,4 +61,4 @@ For different databases, do this:
 
 Or, you know, something like that. This will churn away for a while (a pretty lonw while, actually). When it's done, you should have a database full of data. Congrats!
 
-For more stuff you can do with the pokedex program, and better instructions on how to use `load`, see the [[pokedex documentation]] (`pokedex -h`).
+For more stuff you can do with the pokedex program, and better instructions on how to use `load`, see the [[pokedex documentation|CLI]] (`pokedex -h`).
