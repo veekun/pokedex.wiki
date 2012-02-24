@@ -34,7 +34,7 @@ You might have to invoke `sudo` if you're on a good platform, because this will 
 If you'd rather not do that (good for you!), you should instead:
 
 1. Get virtualenv. It's in most repositores as `python-virtualenv`, or you can use `pip install virtualenv`, or [get it manually](http://pypi.python.org/pypi/virtualenv) if you must.
-2. Create a virtualenv for the `pokedex` project by running `virtualenv some_directory_name`. This will make a directory with a little Python environment inside it.
+2. Create a virtualenv for the `pokedex` project by running `virtualenv some_directory_name`. This will make a directory with a little Python environment inside it. If your system defaults to Python 3 or you run into other version-related problems, make sure you use the `--python=python2` argument (or similar).
 3. Move the `pokedex` project into your shiny new virtualenv.
 4. Run `bin/python setup.py develop`. Make sure you run the `bin/python` *inside your virtualenv*. This will install libraries and the pokedex program *only* inside the virtualenv and will not touch your system Python. Note that the pokedex program will then end up inside that same `bin/` directory.
 
