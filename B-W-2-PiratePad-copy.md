@@ -1,3 +1,7 @@
+http://piratepad.net/pokemon-black-2-white-2
+
+XXX: The dialogue won't make sense without the colour-coded text.  Deal with that, I guess by extracting whatever useful info is in the dialogue so we don't have to keep the dialogue.
+
     [ROM links redacted]
     
     discussion in #projectpokemon and #veekun
