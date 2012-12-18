@@ -4,7 +4,7 @@ For more exhaustive documentation on using the pokedex program, see [[CLI]].
 
 # 0. Install the prerequisites
 
-On install Git, Python, and the Distribute and Virtualenv libraries for Python. **MAKE SURE YOU USE PYTHON 2**, NOT 3.
+Install Git, Python, and the Distribute and Virtualenv libraries for Python. **MAKE SURE YOU USE PYTHON 2**, NOT 3.
 
 On Debian or Ubuntu, that would be `sudo apt-get install git python python-distribute python-virtualenv`.
 
@@ -18,7 +18,7 @@ You can use Git, like I do, if you're familiar with source control:
 
     git clone git://github.com/veekun/pokedex.git
 
-Or you can just go to the [Downloads tab](https://github.com/veekun/pokedex/downloads) on Github and use one of the Download buttons to get a recent copy.
+Or you can just go to the [Downloads tab](https://github.com/veekun/pokedex/downloads) on GitHub and use one of the Download buttons to get a recent copy.
 
 # 2. "Install" the code.
 You have to do this for two reasons: (a) to make sure you have all the right libraries installed, and (b) to create the `pokedex` program, which actually loads the data into a database for you.
@@ -59,6 +59,6 @@ For different databases, do this:
 
     pokedex load -e postgresql://username:password@localhost/database
 
-Or, you know, something like that. This will churn away for a while (a pretty lonw while, actually). When it's done, you should have a database full of data. Congrats!
+Or, you know, something like that. This will churn away for a while (a pretty long while, actually). When it's done, you should have a database full of data. Congrats!
 
 For more stuff you can do with the pokedex program, and better instructions on how to use `load`, see the [[pokedex documentation|CLI]] (`pokedex -h`).
