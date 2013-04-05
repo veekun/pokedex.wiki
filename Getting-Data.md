@@ -9,7 +9,9 @@ Install Git, Python, and the Distribute and Virtualenv libraries for Python. **M
 On Debian or Ubuntu, that would be `sudo apt-get install git python python-distribute python-virtualenv`.
 
 On Windows, get [Git](http://git-scm.com/) and [Python](http://python.org/download/). Then get the [distribute_setup.py](http://python-distribute.org/distribute_setup.py) and run it using Python, by typing
-`C:\python\python27\bin\python C:\wherever\distribute_setup.py` in the command line (substitute whatever paths you have). (We don't have instructions for Virtualenv yet, so just skip that, or figure it out and update this page.)
+`C:\python\python27\bin\python C:\wherever\distribute_setup.py` in the command line (substitute whatever paths you have).
+
+To install virtualenv, you will first need pip installed. Get it by using the command `C:\python\python27\Scripts\easy_install pip`. The easy_install application will find pip and install it for you into the Scripts directory. You can then use pip in the instructions below.
 
 # 1. Get the code.
 You have two options here.
