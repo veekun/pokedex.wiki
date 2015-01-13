@@ -12,6 +12,8 @@ The pokedex schema is showing its age.  It has some ancient assumptions baked in
 
 * Storing the data as CSV is unwieldly: it's hard to read, hard to edit, hard for third parties (especially those not using Python) to do anything with.
 
+**SEE ALSO:** This gist, which should probably be merged into this document: https://gist.github.com/eevee/6a257a9d42400e2d03f9
+
 ### Constraints
 
 * Reloading the database _now_ takes rather a long time — the move and encounter tables in particular are fairly massive, and that's with the move table semi-optimized by using version groups.
