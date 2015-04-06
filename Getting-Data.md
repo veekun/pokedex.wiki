@@ -4,7 +4,7 @@ For more exhaustive documentation on using the `pokedex` program, see [[CLI]].
 
 # 0. Install the prerequisites
 
-Install Git, Python, and the Distribute and Virtualenv libraries for Python. **MAKE SURE YOU USE PYTHON 2**, NOT 3.
+Install Git, Python, and the Distribute and Virtualenv libraries for Python. **MAKE SURE YOU USE PYTHON 2**, NOT 3. In some distributions you may find that Distribute comes under the name of python-Distutils2.
 
 On Debian or Ubuntu, that would be `sudo apt-get install git python python-distribute python-virtualenv`.
 
