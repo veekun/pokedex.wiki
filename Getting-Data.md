@@ -63,6 +63,7 @@ For different databases, do this:
 
     pokedex load -e postgresql://username:password@localhost/database
     pokedex load -e mssql+pyodbc://.\SQLEXPRESS/database?driver=SQL+Server+Native+Client+11.0
+    pokedex load -e mysql+pymysql://username:password@localhost/database
 
 Or, you know, something like that. This will churn away for a while (a pretty long while, actually). Then, do:
 
