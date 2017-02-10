@@ -39,7 +39,7 @@ If you'd rather not the quick way (good for you!), you should instead use:
 ## 2B. The good way
 
 1. Get virtualenv. It's in most repositories as `python-virtualenv`, or you can use `pip install virtualenv`, or [get it manually](http://pypi.python.org/pypi/virtualenv) if you must.
-2. Create a virtualenv for the pokedex project by running `virtualenv ./` inside the `pokedex` directory. This will set up a little Python environment inside it. If your system defaults to Python 3 or you run into other version-related problems, make sure you use the `--python=python2` argument (or similar).
+2. Create a virtualenv for the pokedex project by running `virtualenv ./` inside the topmost `pokedex` directory. This will set up a little Python environment inside it. If your system defaults to Python 3 or you run into other version-related problems, make sure you use the `--python=python2` argument (or similar).
 3. Run `bin/python setup.py develop`. (Or, on Windows, use `Scripts/python setup.py develop`.) Make sure you run the `bin/python` *inside your virtualenv*. This will install libraries and the `pokedex` program *only* inside the virtualenv and will not touch your system Python. Note that the `pokedex` program will then end up inside that same `bin/` (or `Scripts/`) directory, so you'll have to use `bin/pokedex` (or `Scripts/pokedex`) in step 4.
 
 # 3. Prep your database.
