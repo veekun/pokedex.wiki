@@ -10,8 +10,8 @@ On Debian or Ubuntu, that would be `sudo apt-get install git python python-distr
 
 On Windows, get [Git](http://git-scm.com/) and [Python](http://python.org/download/).
 
-> If you're using Python older than 2.7.9 on Windows, then get the [distribute_setup.py](http://python-distribute.org/distribute_setup.py) and run it using Python, by typing
-`C:\python27\python C:\wherever\distribute_setup.py` in the command line (substitute whatever paths you have). Afterwards, install `pip` it by using the command `C:\python27\Scripts\easy_install pip`. The easy_install application will find pip and install it for you into the Scripts directory. You can then use pip in the instructions below.
+> If you're using Python older than 2.7.9 on Windows, then get the [get-pip.py](https://bootstrap.pypa.io/get-pip.py) and run it using Python, by typing
+`C:\python27\python C:\wherever\get-pip.py` in the command line (substitute whatever paths you have). You can then use pip in the instructions below.
 
 # 1. Get the code.
 You have two options here.
