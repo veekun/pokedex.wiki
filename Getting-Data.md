@@ -47,7 +47,7 @@ A lot of people come ask for help, only to realize they sort of forgot this bit.
 
 * Be sure you know which database engine you're using!
 * Be sure you've actually created the database!
-* Be sure you have Python support for it installed! Out of the box, Python ONLY supports SQLite! For PostgreSQL, you'll need `psycopg2`; for MySQL, you'll need `mysqldb`.
+* Be sure you have Python support for it installed! Out of the box, Python ONLY supports SQLite! For PostgreSQL, you'll need `psycopg2`; for MySQL, you'll need `pymysql`.
 
 If you don't care, you can use the default SQLite, but this won't work if you used `sudo` before.
 
