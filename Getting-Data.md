@@ -57,7 +57,7 @@ For the default SQLite, just do:
 
     pokedex load
 
-(Windows users will use `C:\Python27\Scripts\pokedex.exe` or similar instead of `python`.)
+(Windows users will use `C:\Python27\Scripts\pokedex.exe` or similar instead of `pokedex`.)
 
 For different databases, do this:
 
