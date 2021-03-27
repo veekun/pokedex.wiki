@@ -4,14 +4,11 @@ For more exhaustive documentation on using the `pokedex` program, see [[CLI]].
 
 # 0. Install the prerequisites
 
-Install Git, Python, and the Distribute and Virtualenv libraries for Python. **MAKE SURE YOU USE PYTHON 2**, NOT 3. In some distributions you may find that Distribute comes under the name of python-Distutils2.
+Install Git and Python, and the Virtualenv library for Python. 
 
-On Debian or Ubuntu, that would be `sudo apt-get install git python python-distribute python-virtualenv`.
+On Debian or Ubuntu, that would be `sudo apt-get install git python python-virtualenv`.
 
 On Windows, get [Git](http://git-scm.com/) and [Python](http://python.org/download/).
-
-> If you're using Python older than 2.7.9 on Windows, then get the [get-pip.py](https://bootstrap.pypa.io/get-pip.py) and run it using Python, by typing
-`C:\python27\python C:\wherever\get-pip.py` in the command line (substitute whatever paths you have). You can then use pip in the instructions below.
 
 # 1. Get the code.
 You have two options here.
@@ -30,7 +27,7 @@ You can do this...
 ## 2A. The quick way
      python setup.py develop
 
-(Windows users will want to use the full path, e.g. `C:\python27\python` instead of just `python`.)
+(Windows users will want to use the full path, e.g. `C:\Python39\python` instead of just `python`.)
 
 You might have to invoke `sudo` if you're on a good platform, because this will install necessary libraries to your system Python directory.
 
@@ -47,7 +44,7 @@ A lot of people come ask for help, only to realize they sort of forgot this bit.
 
 * Be sure you know which database engine you're using!
 * Be sure you've actually created the database!
-* Be sure you have Python support for it installed! Out of the box, Python ONLY supports SQLite! For PostgreSQL, you'll need `psycopg2`; for MySQL, you'll need `pymysql`.
+* Be sure you have Python support for it installed! Out of the box, Python ONLY supports SQLite! For PostgreSQL, you'll need `psycopg2-binary`; for MySQL, you'll need `pymysql`.
 
 If you don't care, you can use the default SQLite, but this won't work if you used `sudo` before.
 
@@ -57,7 +54,7 @@ For the default SQLite, just do:
 
     pokedex load
 
-(Windows users will use `C:\Python27\Scripts\pokedex.exe` or similar instead of `pokedex`.)
+(Windows users will use `C:\Python39\Scripts\pokedex.exe` or similar instead of `pokedex`.)
 
 For different databases, do this:
 
